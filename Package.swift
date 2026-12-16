@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/imobile/MaioSDK-v2-iOS",
-            exact: "2.2.3"
+            exact: "2.2.4"
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ADGMaioAdapter",
-            url: "https://github.com/AdGeneration/ADG-Maio-iOS-Adapter/releases/download/2.2.300/ADGMaio.xcframework.zip",
-            checksum: "9919469a5e53117dd0f6e0f2eafa1ecf0048d92c2e11174b32a5b6fd1f253f5a"
+            url: "https://github.com/AdGeneration/ADG-Maio-iOS-Adapter/releases/download/2.2.400/ADGMaio.xcframework.zip",
+            checksum: "4553135a1f4e35464853ce609f568964c4a8be6ccc5d7a78148205cbcc903f12"
         ),
     ]
 )
